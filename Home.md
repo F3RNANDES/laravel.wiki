@@ -9,3 +9,5 @@ Para rodar a migration (criar as tabelas no banco) use o comando abaixo:
 Para apagar todas as tabelas e criar novamente, use o comando abixo:
 
 `docker exex -it gic_app php artisan migrate:fresh`
+
+As views (páginas) estão dentro do diretório `resources/views`, dotas as views que forem criadas, devem ser criadas a partir desse diretório.
